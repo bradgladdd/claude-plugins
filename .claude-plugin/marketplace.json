@@ -1,0 +1,11 @@
+{
+    "name": "bradgladdd",
+    "owner": { "name": "bradgladdd" },
+    "plugins": [
+      {
+        "name": "btsc",
+        "source": "https://github.com/bradgladdd/btsc",
+        "description": "Big Tests, Small Code - 5-phase TDD protocol"
+      }
+    ]
+  }
